@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TaskBoard API\\TaskBoard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|d:\\taskboard api\\taskboard\\taskboard\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|solutionrelative:taskboard\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|d:\\taskboard api\\taskboard\\taskboard\\repository\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|solutionrelative:taskboard\\repository\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|d:\\taskboard api\\taskboard\\taskboard\\repository\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|solutionrelative:taskboard\\repository\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|d:\\taskboard api\\taskboard\\taskboard\\interface\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|solutionrelative:taskboard\\interface\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|d:\\taskboard api\\taskboard\\taskboard\\interface\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|solutionrelative:taskboard\\interface\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|d:\\taskboard api\\taskboard\\taskboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|solutionrelative:taskboard\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|d:\\taskboard api\\taskboard\\taskboard\\controllers\\taskboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC3D094C-1F60-41DF-80D0-28B9315A877A}|TaskBoard\\TaskBoard.csproj|solutionrelative:taskboard\\controllers\\taskboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskBoardController.cs",
+              "DocumentMoniker": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Controllers\\TaskBoardController.cs",
+              "RelativeDocumentMoniker": "TaskBoard\\Controllers\\TaskBoardController.cs",
+              "ToolTip": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Controllers\\TaskBoardController.cs",
+              "RelativeToolTip": "TaskBoard\\Controllers\\TaskBoardController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAewEMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T03:05:01.348Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Repository\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskBoard\\Repository\\TaskRepository.cs",
+              "ToolTip": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Repository\\TaskRepository.cs",
+              "RelativeToolTip": "TaskBoard\\Repository\\TaskRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAmwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T21:03:24.473Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginRepository.cs",
+              "DocumentMoniker": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Repository\\LoginRepository.cs",
+              "RelativeDocumentMoniker": "TaskBoard\\Repository\\LoginRepository.cs",
+              "ToolTip": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Repository\\LoginRepository.cs",
+              "RelativeToolTip": "TaskBoard\\Repository\\LoginRepository.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwEMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T07:47:18.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ILoginRepository.cs",
+              "DocumentMoniker": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Interface\\ILoginRepository.cs",
+              "RelativeDocumentMoniker": "TaskBoard\\Interface\\ILoginRepository.cs",
+              "ToolTip": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Interface\\ILoginRepository.cs",
+              "RelativeToolTip": "TaskBoard\\Interface\\ILoginRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T07:47:03.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Program.cs",
+              "RelativeDocumentMoniker": "TaskBoard\\Program.cs",
+              "ToolTip": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Program.cs",
+              "RelativeToolTip": "TaskBoard\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAApwB4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T07:46:22.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Interface\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskBoard\\Interface\\ITaskRepository.cs",
+              "ToolTip": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Interface\\ITaskRepository.cs",
+              "RelativeToolTip": "TaskBoard\\Interface\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T07:43:33.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "TaskBoard\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\TaskBoard API\\TaskBoard\\TaskBoard\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "TaskBoard\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAD4vxUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T06:11:12.498Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
